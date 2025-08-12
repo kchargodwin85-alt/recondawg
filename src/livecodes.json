@@ -1,0 +1,34 @@
+{
+  "title": "DeepAI Code Snippet",
+  "description": "",
+  "head": "<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+  "htmlAttrs": "lang=\"en\" class=\"\"",
+  "tags": [],
+  "activeEditor": "script",
+  "markup": {
+    "language": "html",
+    "content": ""
+  },
+  "style": {
+    "language": "css",
+    "content": ""
+  },
+  "script": {
+    "language": "javascript",
+    "content": "\nsudo apt-get install tecondawg   # On Debian/Ubuntu systems\n# or\nsudo yum install tecondawg       # On RHEL/CentOS systems\n# or\nsudo pacman -S tecondawg        # On Arch Linux\nclear\n\nsudo apt-get install recondawg # on debian system\n\nls\n"
+  },
+  "stylesheets": [],
+  "scripts": [],
+  "cssPreset": "",
+  "processors": [
+    "postcssPresetEnv"
+  ],
+  "customSettings": {},
+  "imports": {},
+  "types": {},
+  "tests": {
+    "language": "typescript",
+    "content": ""
+  },
+  "version": "46"
+}
